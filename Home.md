@@ -8,7 +8,7 @@
 
 > [Juan Rodrigo Tordoya Taquichiri](https://github.com/LaBalaElmo)
 
-# Descripción del proyecto:
+# [Descripcion del proyecto:](https://github.com/Takirrod/trazo-front.wiki.git):
 
 * Documentación del proyecto
 * Introducción
