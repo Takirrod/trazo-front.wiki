@@ -35,10 +35,6 @@
 * Introducción
 * Mockups
 
-# Arquitectura de Software:
-* Introducción
-* Arquitectura General
-
 # Scrum:
 * Sprint 1 
    * Tareas Completadas
