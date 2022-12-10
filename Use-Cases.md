@@ -14,11 +14,22 @@ En esta Sección detallamos los casos de uso para tanto los usuarios finales, qu
 Los casos de uso que existen son:
 1. Casos de uso por parte del usuario.
 - Los usuario pueden ingresar a la pagina.
+- Los usuario puede asiganrse roles libre.
 - Los usuario pueden enlistarse a un trazo.
 - Los usuarios pueden ver los pasos que tiene el trazo, de sus trazos agregados.
 - Los usuarios pueden ver en que paso estan sus trazos.
 
 2. Casos de uso por parte del Administrador
 - El administrador pueden ingresar a la pagina.
-- El Administrador puede ver todos los trazosen proceso.
-- El Administrador puede ver todos los trazosen proceso.
+- El Administrador puede ver todos los trazos en proceso.
+- El Administrador puede ver todos los trazos acabados.
+- El Administrador puede ver todos los trazo existentes.
+- El Administrador puede agregar nuevos trazos.
+- El Administrador puede agregar o quitar roles a los usuarios.
+- El Administrador puede crear o eliminar roles.
+- El Administrador puede agregar o eliminar roles libres de los roles existentes.
+- El Administrador puede hacer todo lo que un usuario puede.
+
+
+
+
