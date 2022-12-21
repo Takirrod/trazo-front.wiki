@@ -42,9 +42,6 @@
 * Sprint 2
    * Tareas Completadas
    * Tareas Arrastradas
-* Sprint 3 
-   * Tareas Completadas
-   * Tareas Arrastradas
 * Endpoints
    * Endpoints Completadas
    * Endpoints Arrastradas
